@@ -1,0 +1,3 @@
+# Runtime dependencies used by the current Python ETL / monitoring scripts
+pyodbc==5.3.0
+truststore==0.10.5
