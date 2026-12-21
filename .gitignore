@@ -1,0 +1,45 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+config.local.*
+
+# Local data and generated diagnostics
+data/raw/
+data/processed/
+data/interim/
+*.log
+*.tmp
+
+# PyInstaller outputs
+build/
+dist/
+*.spec
+
+# Power BI temporary / backup files
+*.bak
+*.tmp
+~$*
+
+# Local executables (publish via GitHub Releases)
+*.exe
