@@ -160,7 +160,6 @@ LuxJobMarket/
 ├── requirements-build.txt
 ├── requirements.in                 # working dependency input, if maintained
 ├── PUBLICATION_REVIEW.md
-├── CONTENTS_PREPARED.txt
 │
 ├── 01_Documentation/
 │   ├── data_quality_rules.md
